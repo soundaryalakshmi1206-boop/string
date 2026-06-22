@@ -14,15 +14,12 @@ public class nonrepeating
        if(a.charAt(i) ==  a.charAt(j)){
           count++;
        }
-       
       }
       if(count == 1){
          System.out.println(a.charAt(i));
          return;
       }
     }
-
-    
     System.out.println("no non-repeating character");
     }
 }   

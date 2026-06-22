@@ -1,23 +1,22 @@
-
-    
 import java.util.Scanner;
-import java.lang.*;
-public class rotation{
 
-    public static void main(String[] args){
-    Scanner sc = new Scanner(System.in);
-    String a = sc.nextLine();  
-    String[] result  = a.split( " ");
-    String longest = "";
-    for(int i = 0 ; i< result.length; i++ ){
-        if(result[i].length() >longest.length()){
-            longest = result[i];
+public class rotation {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        String str1 = sc.nextLine();
+        String str2 = sc.nextLine();
+
+        if (str1.length() != str2.length()) {
+            System.out.println("Not Rotation");
+        } else {
+            String temp = str1 + str1;
+
+            if (temp.contains(str2)) {
+                System.out.println("Rotation");
+            } else {
+                System.out.println("Not Rotation");
+            }
         }
-    }       
-  System.out.println(longest); 
-   
-}   
-
-
+    }
 }
-
