@@ -12,6 +12,7 @@ public class frequencyall
           
        if(result.indexOf(ch) == -1 ){
          result = result + ch;
+         count++;
          
        }
        
@@ -19,6 +20,6 @@ public class frequencyall
     }
 
     
-    System.out.println(result);
+    System.out.println(result + " "+ count);
     }
 }

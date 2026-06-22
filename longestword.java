@@ -10,7 +10,7 @@ public class longestword {
     String[] result  = a.split( " ");
     String longest = "";
     for(int i = 0 ; i< result.length; i++ ){
-        if(result[i].length() >longest.length()){
+        if(result[i].length() > longest.length()){
             longest = result[i];
         }
         
